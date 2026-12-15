@@ -1,0 +1,12 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Combat.EnemyData",
+  "unityVersion": "6000.3.9f1",
+  "count": 3,
+  "assets": [
+    { "name": "Brute", "path": "Assets/Data/Enemies/Brute.asset", "guid": "b1", "data": { "MonoBehaviour": { "health": 300, "speed": 2.0, "preferredDistance": 1.5, "contactDamage": 20, "damageTaken": { "Slash": 1.0, "Blunt": 1.0, "Pierce": 0.5, "Fire": 1.0 } } } },
+    { "name": "Skitter", "path": "Assets/Data/Enemies/Skitter.asset", "guid": "b2", "data": { "MonoBehaviour": { "health": 60, "speed": 6.0, "preferredDistance": 3.0, "contactDamage": 8, "damageTaken": { "Slash": 1.0, "Blunt": 0.5, "Pierce": 1.0, "Fire": 1.0 } } } },
+    { "name": "Spitter", "path": "Assets/Data/Enemies/Spitter.asset", "guid": "b3", "data": { "MonoBehaviour": { "health": 90, "speed": 3.0, "preferredDistance": 10.0, "projectileDamage": 12, "secondsBetweenShots": 2.0, "damageTaken": { "Slash": 1.0, "Blunt": 1.0, "Pierce": 1.0, "Fire": 1.0 } } } }
+  ]
+}

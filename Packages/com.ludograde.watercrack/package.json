@@ -1,0 +1,20 @@
+{
+  "name": "com.ludograde.watercrack",
+  "version": "0.1.0",
+  "displayName": "WaterCrack",
+  "description": "Exports the tuning data in your ScriptableObjects to JSON, so the WaterCrack agent skill can check what your design rewards and punishes. Part of LudoGrade.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "game design",
+    "balancing",
+    "tuning",
+    "incentives",
+    "ludograde"
+  ],
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "documentationUrl": "https://github.com/AntreasKouloumis/WaterCrack"
+}

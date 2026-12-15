@@ -1,0 +1,10 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Village.ShopPrices",
+  "unityVersion": "6000.3.9f1",
+  "count": 1,
+  "assets": [
+    { "name": "GeneralStore", "path": "Assets/Data/Shop/GeneralStore.asset", "guid": "g1", "data": { "MonoBehaviour": { "sellPrice": { "Wood": 3, "Crystal": 40, "Flower": 6, "Chair": 30, "Lantern": 120 }, "dailySellLimit": -1, "priceDropsWhenFlooded": false } } }
+  ]
+}

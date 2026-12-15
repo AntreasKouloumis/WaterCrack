@@ -1,0 +1,12 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Village.RequestData",
+  "unityVersion": "6000.3.9f1",
+  "count": 3,
+  "assets": [
+    { "name": "BakerFlour", "path": "Assets/Data/Requests/BakerFlour.asset", "guid": "e1", "data": { "MonoBehaviour": { "coins": 40, "typicalMinutes": 3.5, "unlocks": "", "storyStep": true } } },
+    { "name": "SmithOre", "path": "Assets/Data/Requests/SmithOre.asset", "guid": "e2", "data": { "MonoBehaviour": { "coins": 55, "typicalMinutes": 5.0, "unlocks": "Forge", "storyStep": true } } },
+    { "name": "HerbalistMoss", "path": "Assets/Data/Requests/HerbalistMoss.asset", "guid": "e3", "data": { "MonoBehaviour": { "coins": 45, "typicalMinutes": 4.0, "unlocks": "", "storyStep": true } } }
+  ]
+}

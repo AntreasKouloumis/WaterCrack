@@ -1,0 +1,13 @@
+{
+  "name": "watercrack",
+  "version": "0.1.0",
+  "description": "Audits a game design for what it actually rewards and punishes, and where that differs from the play you intended, with fixes tied to documented cases. Part of LudoGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/WaterCrack",
+  "repository": "https://github.com/AntreasKouloumis/WaterCrack",
+  "license": "MIT",
+  "keywords": ["unity", "game design", "balancing", "incentives", "ludograde"]
+}

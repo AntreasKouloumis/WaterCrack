@@ -1,0 +1,12 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Village.GatherNode",
+  "unityVersion": "6000.3.9f1",
+  "count": 3,
+  "assets": [
+    { "name": "HomeTree", "path": "Assets/Data/Nodes/HomeTree.asset", "guid": "f1", "data": { "MonoBehaviour": { "material": "Wood", "amountPerGather": 5, "respawnSeconds": 30, "countNearHome": 3, "secondsToGather": 4, "location": "Next to the player's house" } } },
+    { "name": "ValleyCrystal", "path": "Assets/Data/Nodes/ValleyCrystal.asset", "guid": "f2", "data": { "MonoBehaviour": { "material": "Crystal", "amountPerGather": 1, "respawnSeconds": 900, "countNearHome": 0, "secondsToGather": 6, "location": "Hidden caves in the far valley, about 2 minutes' walk from home" } } },
+    { "name": "MeadowFlower", "path": "Assets/Data/Nodes/MeadowFlower.asset", "guid": "f3", "data": { "MonoBehaviour": { "material": "Flower", "amountPerGather": 2, "respawnSeconds": 300, "countNearHome": 0, "secondsToGather": 2, "location": "Meadows across the valley" } } }
+  ]
+}

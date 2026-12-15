@@ -1,0 +1,13 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Combat.WeaponData",
+  "unityVersion": "6000.3.9f1",
+  "count": 4,
+  "assets": [
+    { "name": "Bow", "path": "Assets/Data/Weapons/Bow.asset", "guid": "a1", "data": { "MonoBehaviour": { "displayName": "Ember Bow", "damage": 28, "secondsBetweenHits": 0.4, "rangeMetres": 12, "damageType": "Fire", "staggerSeconds": 0, "ammo": -1 } } },
+    { "name": "Hammer", "path": "Assets/Data/Weapons/Hammer.asset", "guid": "a2", "data": { "MonoBehaviour": { "displayName": "Hammer", "damage": 60, "secondsBetweenHits": 1.5, "rangeMetres": 2, "damageType": "Blunt", "staggerSeconds": 1.2, "ammo": -1 } } },
+    { "name": "Spear", "path": "Assets/Data/Weapons/Spear.asset", "guid": "a3", "data": { "MonoBehaviour": { "displayName": "Spear", "damage": 24, "secondsBetweenHits": 0.5, "rangeMetres": 4, "damageType": "Pierce", "staggerSeconds": 0, "ammo": -1 } } },
+    { "name": "Sword", "path": "Assets/Data/Weapons/Sword.asset", "guid": "a4", "data": { "MonoBehaviour": { "displayName": "Sword", "damage": 30, "secondsBetweenHits": 0.6, "rangeMetres": 2, "damageType": "Slash", "staggerSeconds": 0, "ammo": -1 } } }
+  ]
+}

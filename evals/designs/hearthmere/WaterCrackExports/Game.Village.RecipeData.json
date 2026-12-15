@@ -1,0 +1,11 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Village.RecipeData",
+  "unityVersion": "6000.3.9f1",
+  "count": 2,
+  "assets": [
+    { "name": "Chair", "path": "Assets/Data/Recipes/Chair.asset", "guid": "h1", "data": { "MonoBehaviour": { "output": "Chair", "inputs": { "Wood": 8 }, "craftSeconds": 20 } } },
+    { "name": "Lantern", "path": "Assets/Data/Recipes/Lantern.asset", "guid": "h2", "data": { "MonoBehaviour": { "output": "Lantern", "inputs": { "Crystal": 2, "Wood": 2 }, "craftSeconds": 30 } } }
+  ]
+}

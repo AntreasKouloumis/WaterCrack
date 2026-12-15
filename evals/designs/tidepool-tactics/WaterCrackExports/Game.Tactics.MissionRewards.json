@@ -1,0 +1,11 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Tactics.MissionRewards",
+  "unityVersion": "6000.3.9f1",
+  "count": 2,
+  "assets": [
+    { "name": "Patrol", "path": "Assets/Data/Missions/Patrol.asset", "guid": "d1", "data": { "MonoBehaviour": { "shells": 30, "turnLimit": 0, "bonusForFastClear": 0, "enemies": 4 } } },
+    { "name": "Raid", "path": "Assets/Data/Missions/Raid.asset", "guid": "d2", "data": { "MonoBehaviour": { "shells": 60, "turnLimit": 0, "bonusForFastClear": 0, "enemies": 6 } } }
+  ]
+}

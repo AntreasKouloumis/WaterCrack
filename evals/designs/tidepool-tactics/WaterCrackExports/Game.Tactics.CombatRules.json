@@ -1,0 +1,25 @@
+{
+  "tool": "WaterCrack",
+  "version": "0.1.0",
+  "type": "Game.Tactics.CombatRules",
+  "unityVersion": "6000.3.9f1",
+  "count": 1,
+  "assets": [
+    { "name": "DefaultRules", "path": "Assets/Data/Rules/DefaultRules.asset", "guid": "c1", "data": { "MonoBehaviour": {
+      "baseHitChance": 0.65,
+      "flankHitBonus": 0.10,
+      "coverHitPenaltyAgainstTarget": 0.35,
+      "outOfCoverHitBonusAgainstTarget": 0.30,
+      "flankDamageMultiplier": 1.0,
+      "shotDamage": 4,
+      "pinchDamage": 7,
+      "pinchHitChance": 0.9,
+      "overwatchHitChance": 0.65,
+      "overwatchDamage": 4,
+      "crabHealth": 8,
+      "gullHealth": 8,
+      "gullMoveTiles": 5,
+      "crabMoveTiles": 4
+    } } }
+  ]
+}
