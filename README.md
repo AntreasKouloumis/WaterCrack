@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="WaterCrack"></p>
+
 # WaterCrack
 
 Shows what your design rewards and punishes, and where that differs from what you intended.
